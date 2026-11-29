@@ -132,7 +132,7 @@ Open this URL in your browser to access MarketPulse AI.
 
 **Streamlit Web Application:** 
 
-[Click here to open MarketPulse AI](YOUR_DEPLOYED_STREAMLIT_APP_URL)
+[Click here to open MarketPulse AI]([YOUR_DEPLOYED_STREAMLIT_APP_URL](https://market-pulse-ai-zltkurgdzqr9qduhunxks6.streamlit.app/))
 
 *Replace the placeholder above with your actual deployed Streamlit Community Cloud URL. The localhost address only works on your own computer.*
 
